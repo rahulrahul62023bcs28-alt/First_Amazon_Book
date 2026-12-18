@@ -82,7 +82,7 @@
     !reducedMotionQuery.matches && document.documentElement.dataset.motion !== 'paused';
 
   /* --------------------------------------------------------------------------
-     1. Accessible Pause / Play Motion Control
+     1. Accessible Pause / Play Motion Control & Design Theme Switcher
      -------------------------------------------------------------------------- */
   const motionToggleBtn = document.getElementById('motion-toggle');
   if (motionToggleBtn) {
@@ -97,6 +97,19 @@
       }
     });
   }
+
+  const themeChips = Array.from(document.querySelectorAll('.theme-chip'));
+  themeChips.forEach((chip) => {
+    chip.addEventListener('click', () => {
+      const theme = chip.dataset.theme || 'pastel';
+      if (theme === 'pastel') {
+        delete document.documentElement.dataset.theme;
+      } else {
+        document.documentElement.dataset.theme = theme;
+      }
+      themeChips.forEach((c) => c.classList.toggle('is-active', c === chip));
+    });
+  });
 
   /* --------------------------------------------------------------------------
      2. 3D Book Cover Pointer Tilt (CSS Custom Properties)

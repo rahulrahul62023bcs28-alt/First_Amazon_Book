@@ -1410,3 +1410,169 @@ dialog::backdrop {
     height: 10px;
   }
 }
+
+/* ==========================================================================
+   Design Style Switcher & 4 Unique Visual/Animation Themes
+   ========================================================================== */
+.design-switcher-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding: 10px 14px;
+  width: fit-content;
+  background: rgba(255, 255, 255, 0.9);
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 4px 0 var(--ink);
+}
+
+.switcher-label {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding-inline: 6px;
+}
+
+.theme-chip {
+  padding: 6px 13px;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.theme-chip.is-active {
+  background: var(--butter);
+  transform: translateY(-1px);
+}
+
+/* Theme 2: Galaxy Sparkle */
+html[data-theme="galaxy"] body {
+  background-color: #16102B;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.22) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(111, 210, 255, 0.18) 1px, transparent 1px);
+  background-size: 38px 38px, 22px 22px;
+  color: #F7F3FF;
+}
+
+html[data-theme="galaxy"] .hero-section {
+  background: radial-gradient(circle at 20% 20%, #311F6B 0%, #1B1338 55%, #16102B 100%);
+}
+
+html[data-theme="galaxy"] .section-white,
+html[data-theme="galaxy"] .section-pastel,
+html[data-theme="galaxy"] .section-links {
+  background: #1E163B;
+  color: #F7F3FF;
+  border-color: #8E74FF;
+}
+
+html[data-theme="galaxy"] .nav-shell,
+html[data-theme="galaxy"] .design-switcher-bar,
+html[data-theme="galaxy"] .author-card,
+html[data-theme="galaxy"] .flipbook-shell,
+html[data-theme="galaxy"] .char-card,
+html[data-theme="galaxy"] .studio-sidebar,
+html[data-theme="galaxy"] .amazon-link-card,
+html[data-theme="galaxy"] .edition-specs-card,
+html[data-theme="galaxy"] .spec-pills span {
+  background: #281F4E;
+  color: #F7F3FF;
+  border-color: #A48BFF;
+  box-shadow: 0 6px 0 #0B0718;
+}
+
+html[data-theme="galaxy"] .main-nav a,
+html[data-theme="galaxy"] .hero-lead,
+html[data-theme="galaxy"] .section-head p,
+html[data-theme="galaxy"] .char-info p,
+html[data-theme="galaxy"] .specs-list dt {
+  color: #D7CEFA;
+}
+
+html[data-theme="galaxy"] .char-tag,
+html[data-theme="galaxy"] .kawaii-badge,
+html[data-theme="galaxy"] .title-sub,
+html[data-theme="galaxy"] .theme-chip,
+html[data-theme="galaxy"] .filter-chip,
+html[data-theme="galaxy"] .flip-dot,
+html[data-theme="galaxy"] .tool-btn,
+html[data-theme="galaxy"] .btn-ghost {
+  color: #2B2338;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="galaxy"] .book-cover-frame {
+    box-shadow: 0 0 28px rgba(155, 109, 255, 0.55), 14px 16px 0 #0B0718;
+  }
+  html[data-theme="galaxy"] .char-card:hover {
+    transform: translateY(-8px) scale(1.02);
+  }
+}
+
+/* Theme 3: Candy Comic */
+html[data-theme="comic"] body {
+  background-color: #FFF4B8;
+  background-image: radial-gradient(rgba(255, 107, 158, 0.25) 2.5px, transparent 2.5px);
+  background-size: 18px 18px;
+}
+
+html[data-theme="comic"] .hero-section {
+  background: linear-gradient(135deg, #FFE1EE 0%, #FFF4B8 55%, #D9F4FF 100%);
+}
+
+html[data-theme="comic"] .char-card,
+html[data-theme="comic"] .amazon-link-card,
+html[data-theme="comic"] .edition-specs-card,
+html[data-theme="comic"] .flipbook-shell,
+html[data-theme="comic"] .studio-sidebar {
+  border-width: 4px;
+  border-radius: 14px;
+  box-shadow: 8px 8px 0 var(--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="comic"] .char-card:hover {
+    transform: translate(-3px, -6px) rotate(1.5deg);
+  }
+  html[data-theme="comic"] .sticker-float {
+    animation-duration: 2.2s;
+  }
+}
+
+/* Theme 4: Cozy Sketchbook */
+html[data-theme="sketch"] body {
+  background-color: #FAF3E3;
+  background-image:
+    linear-gradient(rgba(43, 35, 56, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(43, 35, 56, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+html[data-theme="sketch"] .hero-section {
+  background: transparent;
+}
+
+html[data-theme="sketch"] .char-card,
+html[data-theme="sketch"] .amazon-link-card,
+html[data-theme="sketch"] .edition-specs-card,
+html[data-theme="sketch"] .flipbook-shell,
+html[data-theme="sketch"] .studio-sidebar {
+  border-style: dashed;
+  background: #FFFDF8;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="sketch"] .char-card:hover {
+    transform: translateY(-4px);
+  }
+}
+
