@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kawaii World: Cute Little Things to Colour — by Rahul | DoodleNest</title>
+  <meta name="description" content="Kawaii World: Cute Little Things to Colour by Rahul (DoodleNest). An adorable cartoon drawing and colouring adventure for kids, published on Amazon.">
+  <link rel="icon" type="image/png" href="DoodleNest_logo_main.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Ambient animated sky layer (decorative) -->
+  <div class="doodle-sky" aria-hidden="true">
+    <svg class="cloud cloud-1" viewBox="0 0 180 90" width="180" height="90">
+      <path d="M35 72h110a22 22 0 0 0 4-43A34 34 0 0 0 84 18a28 28 0 0 0-48 16 20 20 0 0 0-1 38Z" fill="#ffffff" stroke="#2B2338" stroke-width="3.5" stroke-linejoin="round"/>
+    </svg>
+    <svg class="cloud cloud-2" viewBox="0 0 180 90" width="150" height="75">
+      <path d="M35 72h110a22 22 0 0 0 4-43A34 34 0 0 0 84 18a28 28 0 0 0-48 16 20 20 0 0 0-1 38Z" fill="#ffffff" stroke="#2B2338" stroke-width="3.5" stroke-linejoin="round"/>
+    </svg>
+    <svg class="float-doodle star-a" viewBox="0 0 48 48" width="38" height="38">
+      <path d="M24 4l5.8 12.2 13.4 1.8-9.8 9.4 2.4 13.4L24 34.4 12.2 40.8l2.4-13.4-9.8-9.4 13.4-1.8Z" fill="#FFD84D" stroke="#2B2338" stroke-width="3" stroke-linejoin="round"/>
+    </svg>
+    <svg class="float-doodle heart-a" viewBox="0 0 48 48" width="34" height="34">
+      <path d="M24 41S7 29.5 7 17.5A9.5 9.5 0 0 1 24 12a9.5 9.5 0 0 1 17 5.5C41 29.5 24 41 24 41Z" fill="#FF6B9E" stroke="#2B2338" stroke-width="3" stroke-linejoin="round"/>
+    </svg>
+    <svg class="float-doodle sparkle-a" viewBox="0 0 48 48" width="32" height="32">
+      <path d="M24 3l4.5 16.5L45 24l-16.5 4.5L24 45l-4.5-16.5L3 24l16.5-4.5Z" fill="#6FD2FF" stroke="#2B2338" stroke-width="3" stroke-linejoin="round"/>
+    </svg>
+    <svg class="float-doodle star-b" viewBox="0 0 48 48" width="30" height="30">
+      <path d="M24 4l5.8 12.2 13.4 1.8-9.8 9.4 2.4 13.4L24 34.4 12.2 40.8l2.4-13.4-9.8-9.4 13.4-1.8Z" fill="#C79BFF" stroke="#2B2338" stroke-width="3" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <!-- Confetti canvas for celebrations -->
+  <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand-pill" href="#top">
+        <img src="DoodleNest_logo_main.png" alt="DoodleNest logo" width="36" height="36">
+        <span class="brand-text">
+          <strong>Kawaii World</strong>
+          <small>by DoodleNest</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#peek-inside">Peek Inside</a></li>
+          <li><a href="#characters">Characters</a></li>
+          <li><a href="#studio">Colouring Studio</a></li>
+          <li><a href="#links">Links &amp; Details</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="motion-toggle" class="btn-ghost">Pause Motion</button>
+        <a class="btn-amazon" href="https://www.amazon.com/dp/B0HRYDTSRN?plpRedirect=mhFallback" target="_blank" rel="noopener noreferrer">
+          Buy on Amazon
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section id="top" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge-row">
+            <span class="kawaii-badge badge-pink">First Published Book</span>
+            <span class="kawaii-badge badge-lavender">Amazon KDP · 2026</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-kawaii">Kawaii</span>
+            <span class="title-world">World</span>
+            <span class="title-sub">Cute Little Things to Colour</span>
+          </h1>
+
+          <p class="hero-lead">
+            <strong>An Adorable Cartoon Drawing &amp; Colouring Adventure for Kids</strong> —
+            from cute animals to happy friends, grab your crayons, pencils, and imagination
+            for a joyful colouring journey!
+          </p>
+
+          <div class="author-card">
+            <img src="DoodleNest_logo_main.png" alt="DoodleNest panda mascot logo" width="58" height="58">
+            <div>
+              <p class="author-line">Created by <strong>Rahul</strong> · Published by <strong>DoodleNest</strong></p>
+              <p class="tagline-line">"Imagination Starts Here."</p>
+            </div>
+          </div>
+
+          <div class="spec-pills" aria-label="Book quick specifications">
+            <span>ISBN: 9798142498854</span>
+            <span>ASIN: B0HRYDTSRN</span>
+            <span>8.5 × 11 in</span>
+            <span>Single-Sided Pages</span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a class="btn-primary-pop" href="https://www.amazon.com/dp/B0HRYDTSRN?plpRedirect=mhFallback" target="_blank" rel="noopener noreferrer">
+              Get Your Copy on Amazon
+            </a>
+            <a class="btn-secondary-pop" href="#studio">
+              Try Live Colouring Studio
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="rainbow-halo" aria-hidden="true"></div>
+          <div class="book-3d-wrap" id="book-tilt-card">
+            <div class="book-spine" aria-hidden="true"></div>
+            <div class="book-cover-frame">
+              <img
+                src="Cover Page.png"
+                alt="Front cover of Kawaii World: Cute Little Things to Colour featuring a panda in a nest boat with a fox, bunny, puppy, elephant, and bear"
+                width="1055"
+                height="1491"
+                fetchpriority="high"
+              >
+              <div class="book-glare" aria-hidden="true"></div>
+            </div>
+            <div class="sticker-float sticker-bear" aria-hidden="true">
+              <img src="Bear.jpg" alt="" width="700" height="700">
+            </div>
+            <div class="sticker-float sticker-bunny" aria-hidden="true">
+              <img src="Bunny.jpg" alt="" width="1024" height="1024">
+            </div>
+            <div class="sticker-float sticker-fox" aria-hidden="true">
+              <img src="Fox.jpg" alt="" width="700" height="700">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated hand-drawn wave divider -->
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none" width="1440" height="90">
+          <path class="wave-fill" d="M0,45 C240,95 480,0 720,45 C960,90 1200,10 1440,50 L1440,90 L0,90 Z" fill="#FFFFFF"/>
+          <path class="wave-stroke" d="M0,45 C240,95 480,0 720,45 C960,90 1200,10 1440,50" fill="none" stroke="#2B2338" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- PEEK INSIDE INTERACTIVE FLIPBOOK -->
+    <section id="peek-inside" class="section-white">
+      <div class="container">
+        <div class="section-head reveal-item">
+          <span class="section-kicker">Interactive Preview</span>
+          <h2>Peek Inside the Book</h2>
+          <p>Flip through the actual pages, personalize the nameplate, and explore the creative guide inside <em>Kawaii World</em>.</p>
+        </div>
+
+        <div class="flipbook-shell reveal-item">
+          <div class="flipbook-controls">
+            <button type="button" id="flip-prev" class="btn-flip" aria-label="Previous spread">← Prev Page</button>
+            <div class="flip-dots" role="tablist" aria-label="Book spread pages">
+              <button type="button" class="flip-dot is-active" data-spread="0" role="tab" aria-selected="true">Title</button>
+              <button type="button" class="flip-dot" data-spread="1" role="tab" aria-selected="false">Belongs To</button>
+              <button type="button" class="flip-dot" data-spread="2" role="tab" aria-selected="false">How to Use</button>
+              <button type="button" class="flip-dot" data-spread="3" role="tab" aria-selected="false">Art Pages</button>
+              <button type="button" class="flip-dot" data-spread="4" role="tab" aria-selected="false">Edition Info</button>
+            </div>
+            <button type="button" id="flip-next" class="btn-flip" aria-label="Next spread">Next Page →</button>
+          </div>
+
+          <div class="open-book" id="open-book">
+            <div class="book-page book-page-left" id="spread-left"></div>
+            <div class="book-crease" aria-hidden="true"></div>
+            <div class="book-page book-page-right" id="spread-right"></div>
+          </div>
+
+          <div class="belong-input-bar">
+            <label for="reader-name-input">Personalize Page 3 ("This Book Belongs To"):</label>
+            <input type="text" id="reader-name-input" maxlength="26" placeholder="Type a name (e.g. Aarav, Maya)...">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARACTER GALLERY -->
+    <section id="characters" class="section-pastel">
+      <div class="container">
+        <div class="section-head reveal-item">
+          <span class="section-kicker">Bold, Cozy Line Art</span>
+          <h2>Meet the Kawaii Friends</h2>
+          <p>Every friend sits on its own single-sided 8.5 × 11 in page. Click any character to zoom in or jump straight into colouring!</p>
+        </div>
+
+        <div class="filter-bar reveal-item" role="group" aria-label="Filter characters by theme">
+          <button type="button" class="filter-chip is-active" data-filter="all">All 9 Friends</button>
+          <button type="button" class="filter-chip" data-filter="pets">Cuddly Pets</button>
+          <button type="button" class="filter-chip" data-filter="wild">Woodland &amp; Safari</button>
+          <button type="button" class="filter-chip" data-filter="cozy">Cozy &amp; Winged</button>
+        </div>
+
+        <div class="character-grid" id="character-grid">
+          <!-- Cards populated cleanly in HTML for instant SSR/no-CLS, enhanced by JS -->
+          <article class="char-card reveal-item" data-category="wild" data-char="Bear">
+            <div class="char-thumb">
+              <img src="Bear.jpg" alt="Bear kawaii colouring illustration" width="700" height="700" loading="lazy">
+            </div>
+            <div class="char-info">
+              <span class="char-tag">Woodland</span>
+              <h3>Cuddly Bear</h3>
+              <p>Round tummy, tiny paw pads, and gentle eyes waiting for honey-warm browns or pastel pink!</p>
+              <div class="char-actions">
+                <button type="button" class="btn-mini-colour" data-colour-char="Bear">Colour Now</button>
+                <button type="button" class="btn-mini-zoom" data-zoom-char="Bear">Zoom</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="char-card reveal-item" data-category="pets" data-char="Bunny">
+            <div class="char-thumb">
+              <img src="Bunny.jpg" alt="Little Bunny kawaii colouring illustration" width="1024" height="1024" loading="lazy">
+            </div>
+            <div class="char-info">
+              <span class="char-tag">Cuddly Pet</span>
+              <h3>Little Bunny</h3>
+              <p>Tall floppy ears, fluffy cotton tail, and sparkling eyes ready for soft cream or lavender.</p>
+              <div class="char-actions">
+                <button type="button" class="btn-mini-colour" data-colour-char="Bunny">Colour Now</button>
+                <button type="button" class="btn-mini-zoom" data-zoom-char="Bunny">Zoom</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="char-card reveal-item" data-category="wild" data-char="Elephant">
+            <div class="char-thumb">
+              <img src="Elephant.jpg" alt="Baby Elephant kawaii colouring illustration" width="1080" height="1080" loading="lazy">
+            </div>
+            <div class="char-info">
+              <span class="char-tag">Safari</span>
+              <h3>Baby Elephant</h3>
+              <p>Big cheerful ears and a curled little trunk — fun in sky blue, lilac, or classic silver-grey!</p>
+              <div class="char-actions">
+                <button type="button" class="btn-mini-colour" data-colour-char="Elephant">Colour Now</button>
+                <button type="button" class="btn-mini-zoom" data-zoom-char="Elephant">Zoom</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="char-card reveal-item" data-category="wild" data-char="Fox">
+            <div class="char-thumb">
+              <img src="Fox.jpg" alt="Fox kawaii colouring illustration" width="700" height="700" loading="lazy">
+            </div>
+            <div class="char-info">
+              <span class="char-tag">Woodland</span>
+              <h3>Playful Fox</h3>
+              <p>Fluffy ear tufts and a bushy tail that looks amazing in tangerine orange or starry berry shades.</p>
+              <div class="char-actions">
+                <button type="button" class="btn-mini-colour" data-colour-char="Fox">Colour Now</button>
+                <button type="button" class="btn-mini-zoom" data-zoom-char="Fox">Zoom</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="char-card reveal-item" data-category="wild" data-char="Giraffe">
+            <div class="char-thumb">
+              <img src="Giraffe.jpg" alt="Tiny Giraffe kawaii colouring illustration" width="800" height="800" loading="lazy">
+            </div>
+            <div class="char-info">
+              <span class="char-tag">Safari</span>
+              <h3>Tiny Giraffe</h3>
+              <p>Cute spots, bouncy little horns, and a sweet smile made for sunny yellow and rainbow patches.</p>
+              <div class="char-actions">
+                <button type="button" class="btn-mini-colour" data-colour-char="Giraffe">Colour Now</button>
+                <button type="button" class="btn-mini-zoom" data-zoom-char="Giraffe">Zoom</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="char-card reveal-item" data-category="pets" data-char="Kitten">
+            <div class="char-thumb">
+              <img src="Kitten.jpg" alt="Smiling Kitten kawaii colouring illustration" width="1024" height="1024" loading="lazy">
+            </div>
+            <div class="char-info">
+              <span class="char-tag">Cuddly Pet</span>
+              <h3>Smiling Kitten</h3>
+              <p>Curled tail, pointed ears, and bright starry eyes — invent your own calico or pastel kitty!</p>
+              <div class="char-actions">
+                <button type="button" class="btn-mini-colour" data-colour-char="Kitten">Colour Now</button>
+                <button type="button" class="btn-mini-zoom" data-zoom-char="Kitten">Zoom</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="char-card reveal-item" data-category="cozy" data-char="Owl">
+            <div class="char-thumb">
+              <img src="Owl.jpg" alt="Cute Owl kawaii colouring illustration" width="700" height="700" loading="lazy">
+            </div>
+            <div class="char-info">
+              <span class="char-tag">Winged Friend</span>
+              <h3>Cute Owl</h3>
+              <p>Scalloped belly feathers and expressive brows — super fun for patterning every feather!</p>
+              <div class="char-actions">
+                <button type="button" class="btn-mini-colour" data-colour-char="Owl">Colour Now</button>
+                <button type="button" class="btn-mini-zoom" data-zoom-char="Owl">Zoom</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="char-card reveal-item" data-category="cozy" data-char="Penguins">
+            <div class="char-thumb">
+              <img src="Penguins.jpg" alt="Cute Penguin kawaii colouring illustration" width="1024" height="1024" loading="lazy">
+            </div>
+            <div class="char-info">
+              <span class="char-tag">Chilly &amp; Cozy</span>
+              <h3>Happy Penguin</h3>
+              <p>Flippers out and huge sparkly eyes — try icy aqua, mint, or a berry-purple winter look!</p>
+              <div class="char-actions">
+                <button type="button" class="btn-mini-colour" data-colour-char="Penguins">Colour Now</button>
+                <button type="button" class="btn-mini-zoom" data-zoom-char="Penguins">Zoom</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="char-card reveal-item" data-category="pets" data-char="Puppy">
+            <div class="char-thumb">
+              <img src="Puppy.jpg" alt="Happy Puppy kawaii colouring illustration" width="2048" height="2048" loading="lazy">
+            </div>
+            <div class="char-info">
+              <span class="char-tag">Cuddly Pet</span>
+              <h3>Happy Puppy</h3>
+              <p>Floppy ears, wagging tail, and a joyful grin — just like the cover star next to the panda!</p>
+              <div class="char-actions">
+                <button type="button" class="btn-mini-colour" data-colour-char="Puppy">Colour Now</button>
+                <button type="button" class="btn-mini-zoom" data-zoom-char="Puppy">Zoom</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE KAWAII COLOURING STUDIO -->
+    <section id="studio" class="section-white">
+      <div class="container">
+        <div class="section-head reveal-item">
+          <span class="section-kicker">Interactive Mini-App</span>
+          <h2>Live Kawaii Colouring Studio</h2>
+          <p>"There are no rules. Any colour is a good colour!" Pick a friend below and try colouring right in your browser.</p>
+        </div>
+
+        <div class="studio-layout reveal-item">
+          <aside class="studio-sidebar" aria-label="Colouring tools and palette">
+            <div class="studio-panel">
+              <h3>1. Choose Friend</h3>
+              <div class="studio-char-picker" id="studio-char-picker"></div>
+            </div>
+
+            <div class="studio-panel">
+              <h3>2. Brush &amp; Mode</h3>
+              <div class="tool-grid">
+                <button type="button" class="tool-btn is-active" data-tool="crayon">Crayon Brush</button>
+                <button type="button" class="tool-btn" data-tool="rainbow">Rainbow Magic</button>
+                <button type="button" class="tool-btn" data-tool="fill" id="tool-fill-btn">Magic Fill</button>
+                <button type="button" class="tool-btn" data-tool="eraser">Eraser</button>
+              </div>
+              <div class="size-control">
+                <label for="brush-size">Brush Size: <strong id="brush-size-label">18px</strong></label>
+                <input type="range" id="brush-size" min="6" max="44" value="18">
+              </div>
+            </div>
+
+            <div class="studio-panel">
+              <h3>3. Kawaii Palette</h3>
+              <div class="palette-grid" id="palette-grid" role="group" aria-label="Colour swatches"></div>
+            </div>
+
+            <div class="studio-panel studio-actions-row">
+              <button type="button" id="studio-undo" class="btn-studio-util">Undo</button>
+              <button type="button" id="studio-clear" class="btn-studio-util">Reset</button>
+              <button type="button" id="studio-save" class="btn-studio-save">Save Art &amp; Celebrate</button>
+            </div>
+            <p class="studio-note" id="studio-status" aria-live="polite">Ready to doodle! Black outlines stay crisp automatically.</p>
+          </aside>
+
+          <div class="studio-stage">
+            <div class="canvas-paper" id="canvas-paper">
+              <canvas id="colour-canvas" width="760" height="760" aria-label="Interactive colouring canvas"></canvas>
+              <img id="studio-lineart" class="lineart-overlay" src="Bear.jpg" alt="Active colouring page outline" width="700" height="700">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINKS & EDITION DETAILS SECTION -->
+    <section id="links" class="section-links">
+      <div class="container">
+        <div class="section-head reveal-item">
+          <span class="section-kicker">Official Store &amp; Specs</span>
+          <h2>Links &amp; Published Book Details</h2>
+          <p>Order the printed paperback edition on Amazon or share the official product link below.</p>
+        </div>
+
+        <div class="links-grid reveal-item">
+          <article class="amazon-link-card">
+            <div class="link-card-top">
+              <img src="DoodleNest_logo_main.png" alt="DoodleNest logo" width="64" height="64" loading="lazy">
+              <div>
+                <span class="kawaii-badge badge-butter">Official Amazon Listing</span>
+                <h3>Kawaii World: Cute Little Things to Colour</h3>
+              </div>
+            </div>
+
+            <p class="link-url-box">
+              <code id="amazon-url-text">https://www.amazon.com/dp/B0HRYDTSRN?plpRedirect=mhFallback</code>
+            </p>
+
+            <div class="link-card-buttons">
+              <a class="btn-primary-pop" href="https://www.amazon.com/dp/B0HRYDTSRN?plpRedirect=mhFallback" target="_blank" rel="noopener noreferrer">
+                Open on Amazon.com ↗
+              </a>
+              <button type="button" id="copy-amazon-link" class="btn-secondary-pop">
+                Copy Amazon Link
+              </button>
+            </div>
+            <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+          </article>
+
+          <article class="edition-specs-card">
+            <h3>Edition Specifications</h3>
+            <dl class="specs-list">
+              <div><dt>Title</dt><dd>Kawaii World: Cute Little Things to Colour</dd></div>
+              <div><dt>Subtitle</dt><dd>An Adorable Cartoon Drawing &amp; Colouring Adventure for Kids</dd></div>
+              <div><dt>Author</dt><dd>Rahul</dd></div>
+              <div><dt>Publisher</dt><dd>DoodleNest — <em>Imagination Starts Here.</em></dd></div>
+              <div><dt>Edition</dt><dd>First Edition (2026)</dd></div>
+              <div><dt>ISBN</dt><dd><code>9798142498854</code></dd></div>
+              <div><dt>Amazon ASIN</dt><dd><code>B0HRYDTSRN</code></dd></div>
+              <div><dt>Format</dt><dd>8.5 × 11 inches · Single-sided interior · Amazon KDP</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="DoodleNest_logo_main.png" alt="DoodleNest mascot" width="48" height="48" loading="lazy">
+        <div>
+          <strong>DoodleNest · Kawaii World</strong>
+          <p>Imagination Starts Here. © 2026 Rahul. All rights reserved.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.amazon.com/dp/B0HRYDTSRN?plpRedirect=mhFallback" target="_blank" rel="noopener noreferrer">Amazon Listing</a>
+        <a href="#studio">Colouring Studio</a>
+        <a href="#top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native accessible modal dialog for character zoom preview -->
+  <dialog id="char-modal" closedby="any" aria-labelledby="modal-char-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h1 id="modal-char-title">Character Preview</h1>
+        <form method="dialog">
+          <button type="submit" value="close" class="btn-modal-close" aria-label="Close preview">Close ✕</button>
+        </form>
+      </div>
+      <div class="modal-body">
+        <img id="modal-char-img" src="Bear.jpg" alt="" width="700" height="700">
+        <p id="modal-char-desc"></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="modal-colour-btn" class="btn-primary-pop">Colour This Page in Studio</button>
+        <form method="dialog">
+          <button type="submit" value="done" class="btn-secondary-pop">Done</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
