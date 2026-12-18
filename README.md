@@ -25,7 +25,8 @@
 
 - **Buy on Amazon:** [Kawaii World: Cute Little Things to Colour (ASIN: B0HRYDTSRN)](https://www.amazon.com/dp/B0HRYDTSRN?plpRedirect=mhFallback)
 - **Direct Amazon Product Link:** https://www.amazon.com/dp/B0HRYDTSRN?plpRedirect=mhFallback
-- **Interactive Web Showcase & Colouring Studio:** Open `index.html` (or enable **GitHub Pages** on the `main` branch to play with the animated book preview and live online colouring studio!)
+- **GitHub Repository:** https://github.com/rahulrahul62023bcs28-alt/First_Amazon_Book
+- **Interactive Web Showcase & Colouring Studio:** Open `index.html` (or enable **GitHub Pages** on the `main` branch for `https://rahulrahul62023bcs28-alt.github.io/First_Amazon_Book/`!)
 
 ---
 
